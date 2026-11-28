@@ -5,7 +5,7 @@
 
 Bem-vinda(o) ao repositório do meu portfólio profissional! Ele reúne 11 anos de trajetória entre **gestão de pessoas, tecnologia & inovação e impacto social**: dados e BI, chatbots e IA, desenvolvimento web, DevOps e Psicologia Clínica/Social.
 
-🔗 **Site ao vivo:** [isamtbella.github.io](https://isamtbella.github.io/isamtbella.github.io./)
+🔗 **Site ao vivo:** [isamtbella.github.io](https://isamtbella.github.io)
 
 ---
 
