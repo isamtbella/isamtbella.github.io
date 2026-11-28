@@ -63,7 +63,7 @@ Feito com foco em performance, acessibilidade e design editorial minimalista:
 
 Fique à vontade para falar comigo sobre parcerias, networking ou projetos remotos:
 
-- **Portfólio:** [isamtbella.github.io](https://isamtbella.github.io/isamtbella.github.io./)
+- **Portfólio:** [isamtbella.github.io](https://isamtbella.github.io)
 - **LinkedIn:** [linkedin.com/in/isabella-carvalho-aa743a145](https://www.linkedin.com/in/isabella-carvalho-aa743a145/)
 - **E-mail:** isabellactlemess@gmail.com
 - **Currículo Lattes:** [lattes.cnpq.br/7045107957569078](https://lattes.cnpq.br/7045107957569078)
