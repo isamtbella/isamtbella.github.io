@@ -7,6 +7,8 @@ Bem-vinda(o) ao repositório do meu portfólio profissional! Ele reúne 11 anos 
 
 🔗 **Site ao vivo:** [isamtbella.github.io](https://isamtbella.github.io)
 
+![Preview do portfólio](portfolio-preview.png)
+
 ---
 
 ## 👩‍💻 Sobre Mim
@@ -36,8 +38,8 @@ Também estou aberta a projetos, consultorias e colaborações remotas (nacionai
 O site tem um chatbot, a **IsA**, que responde em português, inglês ou espanhol conforme o idioma da página. Ela é objetiva, apresenta os serviços, pede apenas o nome da pessoa e encaminha o agendamento por e-mail.
 
 - **Front-end:** widget de chat no próprio `index.html`, que envia a mensagem, o idioma e as últimas trocas da conversa.
-- **Back-end:** repositório [isa-back](https://github.com/isamtbella/isa-back), uma API em Node.js + Express que chama a API do Gemini e hospeda no Render.
-- **Segurança:** a chave da API fica só nas variáveis de ambiente do Render, nunca no código nem no GitHub.
+- **Back-end:** repositório [isa-back](https://github.com/isamtbella/isa-back), uma API em Node.js + Express que chama a API do Gemini e roda no Render.
+- **Segurança:** a chave da API fica só nas variáveis de ambiente do Render, nunca no código. A API aceita chamadas apenas do portfólio e limita o número de mensagens por pessoa.
 
 ---
 
