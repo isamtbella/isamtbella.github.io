@@ -1,0 +1,31 @@
+# Mantém o back-end da IsA (Render, plano gratuito) acordado.
+# O Render desliga o serviço depois de 15 minutos sem visitas, e a primeira mensagem depois disso
+# demora quase um minuto. Este agendamento chama o servidor a cada 10 minutos.
+# O mesmo servidor atende a IsA (portfólio) e o "Pergunte ao Dado Fácil".
+# Cabe no plano gratuito do Render (750 horas por mês para um serviço ligado o mês todo, ~730 h).
+# Repositório público: os minutos do GitHub Actions não são cobrados.
+# Obs.: o GitHub pausa agendamentos de repositórios sem nenhum commit por 60 dias. Se isso acontecer,
+# é só reativar em Actions > "Manter a IsA acordada" > Enable workflow.
+name: Manter a IsA acordada
+
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  acordar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Chamar o servidor
+        run: |
+          for tentativa in 1 2 3; do
+            codigo=$(curl -s -o /dev/null -w "%{http_code}" --max-time 60 https://isa-back-xkm5.onrender.com/ || true)
+            echo "tentativa $tentativa: HTTP $codigo"
+            [ "$codigo" = "200" ] && exit 0
+            sleep 10
+          done
+          echo "::warning::O servidor da IsA não respondeu"
